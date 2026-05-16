@@ -1,0 +1,53 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Invoice {
+  id            Int        @id @default(autoincrement())
+  invoiceNumber String     @unique
+  customerName  String
+  customerEmail String
+  amount        Float
+  amountPaid    Float      @default(0)
+  dueDate       DateTime
+  notes         String?
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+  reminders     Reminder[]
+  activities    Activity[]
+  promises      Promise[]
+}
+
+model Reminder {
+  id             Int      @id @default(autoincrement())
+  invoiceId      Int
+  invoice        Invoice  @relation(fields: [invoiceId], references: [id], onDelete: Cascade)
+  templateType   String
+  sentAt         DateTime @default(now())
+  status         String
+  messagePreview String
+}
+
+model Activity {
+  id          Int      @id @default(autoincrement())
+  invoiceId   Int
+  invoice     Invoice  @relation(fields: [invoiceId], references: [id], onDelete: Cascade)
+  type        String
+  description String
+  createdAt   DateTime @default(now())
+}
+
+model Promise {
+  id           Int      @id @default(autoincrement())
+  invoiceId    Int
+  invoice      Invoice  @relation(fields: [invoiceId], references: [id], onDelete: Cascade)
+  promisedDate DateTime
+  status       String   @default("pending")
+  note         String?
+  createdAt    DateTime @default(now())
+}
