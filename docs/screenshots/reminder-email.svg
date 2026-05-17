@@ -1,0 +1,12 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="760" rx="28" fill="#9ca3af"/><rect x="520" y="150" width="560" height="470" rx="14" fill="white"/>
+  <text x="550" y="208" font-family="Inter,Arial" font-size="28" font-weight="900" fill="#0f172a">Email customer</text><text x="1030" y="206" font-family="Inter,Arial" font-size="32" fill="#94a3b8">×</text>
+  <rect x="550" y="245" width="500" height="82" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="574" cy="286" r="8" fill="#2563eb"/><text x="598" y="288" font-family="Inter,Arial" font-size="21" font-weight="900" fill="#0f172a">Gentle nudge</text><text x="598" y="318" font-family="Inter,Arial" font-size="17" fill="#64748b">Polite and simple.</text>
+  <rect x="550" y="350" width="500" height="82" rx="8" fill="white" stroke="#dbe4ee"/>
+  <circle cx="574" cy="391" r="7" stroke="#64748b" stroke-width="2"/><text x="598" y="393" font-family="Inter,Arial" font-size="21" font-weight="900" fill="#0f172a">Payment follow-up</text><text x="598" y="423" font-family="Inter,Arial" font-size="17" fill="#64748b">Clear note for late invoices.</text>
+  <rect x="550" y="455" width="500" height="82" rx="8" fill="white" stroke="#dbe4ee"/>
+  <circle cx="574" cy="496" r="7" stroke="#64748b" stroke-width="2"/><text x="598" y="498" font-family="Inter,Arial" font-size="21" font-weight="900" fill="#0f172a">Final note</text><text x="598" y="528" font-family="Inter,Arial" font-size="17" fill="#64748b">Use only when you need a firm close.</text>
+  <rect x="855" y="565" width="98" height="48" rx="9" fill="white" stroke="#dbe4ee"/><text x="878" y="596" font-family="Inter,Arial" font-size="19" fill="#475569">Cancel</text>
+  <rect x="970" y="565" width="80" height="48" rx="9" fill="#0f172a"/><text x="992" y="596" font-family="Inter,Arial" font-size="19" font-weight="800" fill="white">Send</text>
+</svg>

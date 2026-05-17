@@ -1,0 +1,40 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="760" rx="28" fill="#f6f8fb"/>
+  <rect width="280" height="760" fill="white"/>
+  <rect x="24" y="24" width="40" height="40" rx="8" fill="#059669"/>
+  <text x="76" y="55" font-family="Inter,Arial" font-size="26" font-weight="800" fill="#0f172a">PayFlow</text>
+  <rect x="16" y="112" width="248" height="46" rx="8" fill="#e8fff3"/>
+  <text x="66" y="143" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#047857">Home</text>
+  <text x="66" y="198" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Follow-ups</text>
+  <text x="66" y="252" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Invoices</text>
+  <text x="330" y="70" font-family="Inter,Arial" font-size="34" font-weight="800" fill="#0f172a">Today</text>
+  <text x="330" y="106" font-family="Inter,Arial" font-size="20" fill="#64748b">See what needs a follow-up, then move on.</text>
+  <rect x="1390" y="58" width="160" height="48" rx="10" fill="#059669"/>
+  <text x="1410" y="90" font-family="Inter,Arial" font-size="19" font-weight="800" fill="white">Create Invoice</text>
+  <rect x="330" y="145" width="400" height="112" rx="10" fill="white" stroke="#dbe4ee"/>
+  <rect x="745" y="145" width="400" height="112" rx="10" fill="white" stroke="#dbe4ee"/>
+  <rect x="1160" y="145" width="390" height="112" rx="10" fill="white" stroke="#fecaca"/>
+  <text x="352" y="181" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#64748b">Payment left</text>
+  <text x="352" y="226" font-family="Inter,Arial" font-size="31" font-weight="900" fill="#0f172a">₹6,01,600.00</text>
+  <text x="767" y="181" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#64748b">Received</text>
+  <text x="767" y="226" font-family="Inter,Arial" font-size="31" font-weight="900" fill="#0f172a">₹4,69,925.00</text>
+  <text x="1182" y="181" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#64748b">Need follow-up</text>
+  <text x="1182" y="226" font-family="Inter,Arial" font-size="31" font-weight="900" fill="#0f172a">2</text>
+  <rect x="330" y="306" width="1220" height="410" rx="10" fill="white" stroke="#dbe4ee"/>
+  <text x="352" y="348" font-family="Inter,Arial" font-size="24" font-weight="800" fill="#0f172a">Next follow-ups</text>
+  <text x="352" y="376" font-family="Inter,Arial" font-size="18" fill="#64748b">Oldest unpaid invoices appear first.</text>
+  <text x="1438" y="360" font-family="Inter,Arial" font-size="19" font-weight="800" fill="#047857">Open list →</text>
+  <line x1="330" y1="402" x2="1550" y2="402" stroke="#e5edf5"/>
+  <g font-family="Inter,Arial" font-size="20" fill="#0f172a" font-weight="800">
+    <text x="352" y="444">Dalla gang</text><text x="1415" y="444">₹5,50,000.00</text>
+    <text x="352" y="524">Acme Analytics</text><text x="1445" y="524">₹4,200.00</text>
+    <text x="352" y="604">Indigo Retail</text><text x="1432" y="604">₹10,400.00</text>
+    <text x="352" y="684">Northstar Studio</text><text x="1445" y="684">₹1,850.00</text>
+  </g>
+  <g font-family="Inter,Arial" font-size="17" fill="#64748b">
+    <text x="352" y="470">#INV-2294</text><text x="352" y="550">#DEMO-1001</text><text x="352" y="630">#DEMO-1008</text><text x="352" y="710">#DEMO-1002</text>
+  </g>
+  <g font-family="Inter,Arial" font-size="17" fill="#e11d48" font-weight="700">
+    <text x="1445" y="550">36 days late</text><text x="1445" y="630">49 days late</text><text x="1445" y="710">4 days late</text>
+  </g>
+</svg>

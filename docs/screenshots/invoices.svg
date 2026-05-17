@@ -1,0 +1,17 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="760" rx="28" fill="#f6f8fb"/><rect width="280" height="760" fill="white"/>
+  <rect x="24" y="24" width="40" height="40" rx="8" fill="#059669"/><text x="76" y="55" font-family="Inter,Arial" font-size="26" font-weight="800" fill="#0f172a">PayFlow</text>
+  <text x="66" y="143" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Home</text><text x="66" y="197" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Follow-ups</text>
+  <rect x="16" y="220" width="248" height="46" rx="8" fill="#e8fff3"/><text x="66" y="251" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#047857">Invoices</text>
+  <text x="310" y="62" font-family="Inter,Arial" font-size="34" font-weight="900" fill="#0f172a">Invoices</text>
+  <rect x="310" y="96" width="880" height="48" rx="10" fill="white" stroke="#dbe4ee"/><text x="356" y="127" font-family="Inter,Arial" font-size="19" fill="#94a3b8">Search by id, customer, number, email...</text>
+  <rect x="1200" y="96" width="190" height="48" rx="8" fill="white" stroke="#dbe4ee"/><text x="1220" y="127" font-family="Inter,Arial" font-size="19" fill="#0f172a">Part-paid</text>
+  <rect x="1430" y="28" width="150" height="48" rx="10" fill="#059669"/><text x="1452" y="60" font-family="Inter,Arial" font-size="19" font-weight="800" fill="white">New Invoice</text>
+  <rect x="310" y="190" width="1260" height="360" rx="10" fill="white" stroke="#dbe4ee"/>
+  <rect x="310" y="190" width="1260" height="58" rx="10" fill="#f8fafc"/>
+  <g font-family="Inter,Arial" font-size="17" font-weight="800" fill="#64748b"><text x="330" y="225">INVOICE</text><text x="772" y="225">DUE</text><text x="980" y="225">STATUS</text><text x="1260" y="225">BALANCE</text><text x="1490" y="225">ACTION</text></g>
+  <g font-family="Inter,Arial" font-size="20" font-weight="900" fill="#0f172a"><text x="330" y="290">Indigo Retail</text><text x="772" y="290">Mar 29, 2026</text><text x="1240" y="290">₹10,400.00</text><text x="330" y="370">Brightline Health</text><text x="772" y="370">May 4, 2026</text><text x="1248" y="370">₹3,600.00</text><text x="330" y="450">Kaveri Foods</text><text x="772" y="450">May 11, 2026</text><text x="1248" y="450">₹4,800.00</text><text x="330" y="530">Dalla gang</text><text x="772" y="530">Jun 15, 2026</text><text x="1232" y="530">₹5,50,000.00</text></g>
+  <g font-family="Inter,Arial" font-size="17" fill="#94a3b8"><text x="330" y="316">#DEMO-1008 · finance@indigoretail.in</text><text x="330" y="396">#DEMO-1003 · ap@brightlinehealth...</text><text x="330" y="476">#DEMO-1007 · accounts@kaverifood...</text><text x="330" y="556">#INV-2294 · pauchu284@gmail.com</text></g>
+  <g font-family="Inter,Arial" font-size="16" font-weight="800" fill="#b45309"><text x="996" y="292">Part-paid</text><text x="996" y="372">Part-paid</text><text x="996" y="452">Part-paid</text><text x="996" y="532">Part-paid</text></g>
+  <g font-family="Inter,Arial" font-size="16" font-weight="800" fill="#e11d48"><text x="772" y="316">49 days late</text><text x="772" y="396">13 days late</text><text x="772" y="476">6 days late</text></g>
+</svg>

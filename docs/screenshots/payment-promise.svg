@@ -1,0 +1,8 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="760" rx="28" fill="#9ca3af"/><rect x="560" y="170" width="480" height="420" rx="14" fill="white"/>
+  <text x="590" y="228" font-family="Inter,Arial" font-size="28" font-weight="900" fill="#0f172a">Add payment date</text><text x="990" y="226" font-family="Inter,Arial" font-size="32" fill="#94a3b8">×</text>
+  <text x="590" y="280" font-family="Inter,Arial" font-size="18" font-weight="800" fill="#334155">Payment date</text><rect x="590" y="294" width="420" height="54" rx="8" fill="white" stroke="#dbe4ee"/><text x="610" y="329" font-family="Inter,Arial" font-size="21" fill="#94a3b8">17/05/2026</text>
+  <text x="590" y="390" font-family="Inter,Arial" font-size="18" font-weight="800" fill="#334155">Note (optional)</text><rect x="590" y="404" width="420" height="100" rx="8" fill="white" stroke="#0f172a" stroke-width="2"/><text x="610" y="438" font-family="Inter,Arial" font-size="20" fill="#0f172a">promised to pay on 20/07/2026</text>
+  <rect x="778" y="530" width="98" height="48" rx="9" fill="white" stroke="#dbe4ee"/><text x="801" y="561" font-family="Inter,Arial" font-size="19" fill="#475569">Cancel</text>
+  <rect x="892" y="530" width="118" height="48" rx="9" fill="#0f172a"/><text x="914" y="561" font-family="Inter,Arial" font-size="19" font-weight="800" fill="white">Save date</text>
+</svg>

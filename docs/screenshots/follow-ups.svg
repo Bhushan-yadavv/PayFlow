@@ -1,0 +1,32 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="760" rx="28" fill="#f6f8fb"/>
+  <rect width="280" height="760" fill="white"/>
+  <rect x="24" y="24" width="40" height="40" rx="8" fill="#059669"/>
+  <text x="76" y="55" font-family="Inter,Arial" font-size="26" font-weight="800" fill="#0f172a">PayFlow</text>
+  <text x="66" y="143" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Home</text>
+  <rect x="16" y="166" width="248" height="46" rx="8" fill="#e8fff3"/>
+  <text x="66" y="197" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#047857">Follow-ups</text>
+  <text x="66" y="252" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Invoices</text>
+  <text x="380" y="62" font-family="Inter,Arial" font-size="34" font-weight="900" fill="#0f172a">Follow-ups</text>
+  <text x="380" y="98" font-family="Inter,Arial" font-size="20" fill="#64748b">A short list of customers to contact next.</text>
+  <rect x="380" y="126" width="1120" height="48" rx="10" fill="white" stroke="#dbe4ee"/>
+  <text x="430" y="157" font-family="Inter,Arial" font-size="19" fill="#94a3b8">Search by id, customer, number, email...</text>
+  <rect x="380" y="200" width="135" height="46" rx="23" fill="#0f172a"/><text x="397" y="230" font-family="Inter,Arial" font-size="19" font-weight="800" fill="white">All open  10</text>
+  <rect x="530" y="200" width="100" height="46" rx="23" fill="white" stroke="#dbe4ee"/><text x="552" y="230" font-family="Inter,Arial" font-size="19" font-weight="800" fill="#475569">Late  2</text>
+  <rect x="645" y="200" width="140" height="46" rx="23" fill="white" stroke="#dbe4ee"/><text x="666" y="230" font-family="Inter,Arial" font-size="19" font-weight="800" fill="#475569">Part-paid  4</text>
+  <text x="1120" y="230" font-family="Inter,Arial" font-size="18" fill="#475569">☐ Group by customer</text>
+  <rect x="380" y="315" width="1120" height="230" rx="10" fill="white" stroke="#dbe4ee"/>
+  <text x="402" y="358" font-family="Inter,Arial" font-size="16" font-weight="800" fill="#b45309">Part-paid</text>
+  <text x="500" y="358" font-family="Inter,Arial" font-size="17" font-weight="800" fill="#e11d48">49 days late</text>
+  <text x="402" y="396" font-family="Inter,Arial" font-size="24" font-weight="900" fill="#0f172a">Indigo Retail</text>
+  <text x="402" y="426" font-family="Inter,Arial" font-size="19" fill="#64748b">finance@indigoretail.in</text>
+  <text x="402" y="462" font-family="Inter,Arial" font-size="18" fill="#64748b">#DEMO-1008    Due Mar 29, 2026</text>
+  <text x="1358" y="370" font-family="Inter,Arial" font-size="28" font-weight="900" fill="#0f172a">₹10,400.00</text>
+  <text x="1375" y="402" font-family="Inter,Arial" font-size="17" fill="#94a3b8">Ask for balance</text>
+  <line x1="402" y1="486" x2="1480" y2="486" stroke="#e5edf5"/><text x="402" y="526" font-family="Inter,Arial" font-size="17" fill="#64748b">5 emails sent</text>
+  <rect x="380" y="565" width="1120" height="160" rx="10" fill="white" stroke="#dbe4ee"/>
+  <text x="402" y="608" font-family="Inter,Arial" font-size="16" font-weight="800" fill="#be123c">Needs follow-up</text>
+  <text x="550" y="608" font-family="Inter,Arial" font-size="17" font-weight="800" fill="#e11d48">36 days late</text>
+  <text x="402" y="646" font-family="Inter,Arial" font-size="24" font-weight="900" fill="#0f172a">Acme Analytics</text>
+  <text x="1368" y="620" font-family="Inter,Arial" font-size="28" font-weight="900" fill="#0f172a">₹4,200.00</text>
+</svg>

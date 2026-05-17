@@ -1,0 +1,16 @@
+<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="760" rx="28" fill="#f6f8fb"/><rect width="280" height="760" fill="white"/>
+  <rect x="24" y="24" width="40" height="40" rx="8" fill="#059669"/><text x="76" y="55" font-family="Inter,Arial" font-size="26" font-weight="800" fill="#0f172a">PayFlow</text>
+  <text x="66" y="143" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Home</text><text x="66" y="197" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#64748b">Follow-ups</text>
+  <rect x="16" y="220" width="248" height="46" rx="8" fill="#e8fff3"/><text x="66" y="251" font-family="Inter,Arial" font-size="20" font-weight="700" fill="#047857">Invoices</text>
+  <text x="605" y="52" font-family="Inter,Arial" font-size="34" font-weight="900" fill="#0f172a">New invoice</text><text x="605" y="86" font-family="Inter,Arial" font-size="20" fill="#64748b">Add the basics. You can follow up later.</text>
+  <rect x="550" y="125" width="780" height="560" rx="10" fill="white" stroke="#dbe4ee"/>
+  <text x="615" y="185" font-family="Inter,Arial" font-size="24" font-weight="900" fill="#0f172a">Invoice details</text><line x1="580" y1="220" x2="1300" y2="220" stroke="#e5edf5"/>
+  <g font-family="Inter,Arial" font-size="18" font-weight="800" fill="#334155">
+    <text x="580" y="270">Invoice Number</text><text x="950" y="270">Due Date</text><text x="580" y="382">Customer Name</text><text x="950" y="382">Customer Email</text><text x="580" y="494">Invoice amount</text><text x="580" y="606">Notes (Optional)</text>
+  </g>
+  <g fill="white" stroke="#dbe4ee"><rect x="580" y="285" width="350" height="52" rx="8"/><rect x="950" y="285" width="350" height="52" rx="8"/><rect x="580" y="397" width="350" height="52" rx="8"/><rect x="950" y="397" width="350" height="52" rx="8"/><rect x="580" y="509" width="720" height="52" rx="8"/><rect x="580" y="621" width="720" height="90" rx="8"/></g>
+  <g font-family="Inter,Arial" font-size="20" fill="#0f172a"><text x="598" y="319">INV-1571</text><text x="970" y="319">16/06/2026</text><text x="598" y="431">ABCD</text><text x="970" y="431">abcdefg@gmail.com</text><text x="598" y="543">40000</text></g>
+  <rect x="1028" y="724" width="100" height="48" rx="9" fill="white" stroke="#dbe4ee"/><text x="1050" y="755" font-family="Inter,Arial" font-size="19" fill="#475569">Cancel</text>
+  <rect x="1145" y="724" width="155" height="48" rx="9" fill="#059669"/><text x="1164" y="755" font-family="Inter,Arial" font-size="19" font-weight="800" fill="white">Create Invoice</text>
+</svg>
